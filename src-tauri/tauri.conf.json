@@ -1,0 +1,4 @@
+{"productName":"OS Intelligence","version":"0.1.0","identifier":"com.hassan.osintelligence",
+"build":{"beforeDevCommand":"npm run dev","devUrl":"http://localhost:1420","beforeBuildCommand":"npm run build","frontendDist":"../dist"},
+"app":{"windows":[],"security":{"csp":"default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src ipc: http://ipc.localhost"}},
+"bundle":{"active":true,"targets":["nsis"],"icon":["icons/icon.ico","icons/icon.png"]}}
